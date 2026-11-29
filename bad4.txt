@@ -29818,7 +29818,7 @@
 //samsung
 0.0.0.0 metrics.icloud.com
 0.0.0.0 metrics.mzstatic.com
-0.0.0.0
+0.0.0.0 adblock.turtlecute.org*
 0.0.0.0
 0.0.0.0
 0.0.0.0
